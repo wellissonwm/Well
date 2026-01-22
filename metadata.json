@@ -1,0 +1,7 @@
+{
+  "name": "AngleView",
+  "description": "Professional tool for designers and 3D artists to generate multi-angle orthogonal views (0°, 90°, 180°, 270°) from a single image using AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
